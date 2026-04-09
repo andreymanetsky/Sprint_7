@@ -1,0 +1,1 @@
+{"uuid":"c3f3db23-fe39-4769-8994-242d3a6b469a","name":"createOrderWithoutColorField()","children":["acbc5dd5-2ea9-4cb0-a738-6d38bd662587"],"befores":[{"name":"setUp","status":"passed","stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1775724697998,"stop":1775724697999}],"afters":[],"start":1775724697997,"stop":1775724698249}
